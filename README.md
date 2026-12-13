@@ -7,3 +7,5 @@
     <img src="assets/pixel-bear.gif" width="64" height="64" align="middle" alt="ドット絵のクマ">
   </picture>
 </h1>
+
+![過去1年のGitHubコントリビューションを四季の色で表した立体カレンダー](profile-3d-contrib/profile-season.svg)
