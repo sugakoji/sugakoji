@@ -4,6 +4,6 @@
   sugakoji
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/pixel-bear.png">
-    <img src="assets/pixel-bear.gif" width="56" height="56" align="middle" alt="ドット絵のクマ">
+    <img src="assets/pixel-bear.gif" width="64" height="64" align="middle" alt="ドット絵のクマ">
   </picture>
 </h1>
